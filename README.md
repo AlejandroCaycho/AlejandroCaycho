@@ -1,11 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/banner.svg?v=5">
-  <img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/banner.svg?v=5" alt="Carlos Alejandro Caycho — Full Stack Engineering" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/banner.svg">
+  <img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/banner.svg" alt="Carlos Alejandro Caycho — Full Stack Engineering" width="100%">
 </picture>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/ticker.svg?v=5" width="100%" alt="Stack"/>
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/ticker.svg" width="100%" alt="Stack"/>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/role.svg?v=5" width="100%" alt="Rol"/>
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/role.svg" width="100%" alt="Rol"/>
 
 <br>
 
@@ -13,7 +13,7 @@
 <tr>
 <td width="55%" valign="middle">
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/terminal.svg?v=5" width="100%" alt="Terminal"/>
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/terminal.svg" width="100%" alt="Terminal"/>
 
 </td>
 <td width="45%" valign="middle" align="center">
@@ -31,19 +31,19 @@
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=5" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/divider.svg" width="100%">
 
 <h2 align="center">◈ Stack Tecnológico</h2>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/stack.svg?v=5" width="100%" alt="Stack"/>
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/stack.svg" width="100%" alt="Stack"/>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=5" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/divider.svg" width="100%">
 
 <h2 align="center">◈ Áreas de Especialidad</h2>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/cards.svg?v=5" width="100%" alt="Áreas"/>
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/cards.svg" width="100%" alt="Áreas"/>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=5" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/divider.svg" width="100%">
 
 <h2 align="center">◈ Proyectos</h2>
 
@@ -79,7 +79,7 @@ Control de sistema mediante comandos de voz con procesamiento en local.
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=5" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/divider.svg" width="100%">
 
 <h2 align="center">◈ Principios</h2>
 
@@ -110,7 +110,7 @@ Si no está automatizado, no existe. Contenedores y ambientes idénticos.
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=5" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/2026/divider.svg" width="100%">
 
 <div align="center">
 
