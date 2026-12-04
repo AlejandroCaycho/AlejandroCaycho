@@ -3,13 +3,13 @@
 <tr>
 <td valign="top">
 
-# 👋 ¡Hola mundo! Soy **Carlos Caycho** 🇵🇪
+# 👋 ¡Hola mundo! Soy **Carlos Alejandro Caycho** 🇵🇪
 
 > Estudiante avanzado de **Análisis de Sistemas** | Full Stack Developer en evolución constante | Apasionado por la tecnología, la innovación y la construcción de soluciones que transforman ideas en realidades.
 
 </td>
 <td>
-  <img src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" alt="Carlos Caycho" witdh="230px" />
+  <img src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" alt="Carlos Alejandro Caycho" width="230px" />
 </td>
 </tr>
 </table>
@@ -30,8 +30,7 @@
 
 - 📱 [WhatsApp directo](https://wa.me/51903011604)
 - 📧 [Email institucional](mailto:carlos.caycho.casas@vallegrande.edu.pe)
-- 🧑‍💻 [GitHub](https://github.com/CarlosCaychoCasas)
-- 📹 [YouTube Dev Logs](https://www.youtube.com/@CarlosAlejandroCaychoCasas)
+- 🧑‍💻 [GitHub](https://github.com/AlejandroCaycho)
 
 ---
 
@@ -46,29 +45,6 @@
 
 ---
 
-## 🛠️ Proyectos en acción
-
-<p align="center">
-  <a href="https://cxrlscpx.vercel.app/" target="_blank">
-    <img src="https://api.microlink.io/?url=https://cxrlscpx.vercel.app/&screenshot=true&embed=screenshot.url" alt="Vista previa de cxrlscpx.vercel.app" width="600"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/CarlosCaychoCasas/NetReaper">
-    <img alt="NetReaper" src="https://img.shields.io/badge/NetReaper-CyberThreatSimulator-blueviolet?style=for-the-badge&logo=github">
-  </a>
-  <a href="https://github.com/CarlosCaychoCasas/L4D2-Mods">
-    <img alt="L4D2 Mods" src="https://img.shields.io/badge/L4D2-SlideCancel%20Mod-darkgreen?style=for-the-badge&logo=steam">
-  </a>
-  <a href="https://github.com/CarlosCaychoCasas/Sistema-Restaurante">
-    <img alt="Restaurante" src="https://img.shields.io/badge/Restaurante-System-orange?style=for-the-badge&logo=springboot">
-  </a>
-</p>
-
-
----
-
 ## 🎯 Proyectos más destacados
 
 - 🔐 **Sistema Integral para Restaurantes** (Login, pedidos, reservas, menú, inventarios, JasperReports)
@@ -78,6 +54,7 @@
 - 🛡 **NetReaper - Cyber Threat Simulator** (simulación educativa de ciberataques)
 
 ---
+
 ## 🎮 Steam Gamer Tag
 
 <p align="center">
@@ -93,7 +70,7 @@
 
 ---
 
-📅 **Última actualización:** _03 de julio de 2025_  
-🔗 _Hecho con 💚 por [Carlos Caycho](https://github.com/CarlosCaychoCasas)_
+📅 **Última actualización:** _04 de diciembre de 2026_  
+🔗 _Hecho con 💚 por [Carlos Alejandro Caycho](https://github.com/AlejandroCaycho)_
 
 ---
