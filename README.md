@@ -110,16 +110,16 @@ automatización de procesos.
 
 ## ◈ Proyectos
 
-> **Sistema Integral de Gestión para Restaurantes**
-> Plataforma completa: autenticación, pedidos, reservas, control de inventario y reportería automatizada.
+> **Sistema Integral de Gestión para Restaurantes**<br>
+> Plataforma completa: autenticación, pedidos, reservas, control de inventario y reportería automatizada.<br>
 > `Spring Boot` · `Angular` · `SQL Server` · `JasperReports`
 
-> **Plataforma de Reclamos y Facturación Web**
-> Módulo de facturación electrónica con notificaciones en tiempo real y chat de soporte integrado.
+> **Plataforma de Reclamos y Facturación Web**<br>
+> Módulo de facturación electrónica con notificaciones en tiempo real y chat de soporte integrado.<br>
 > `Spring Boot` · `React` · `Socket` · `Docker`
 
-> **Asistente de Automatización Local**
-> Sistema de control por voz con procesamiento de lenguaje natural ejecutado en local.
+> **Asistente de Automatización Local**<br>
+> Sistema de control por voz con procesamiento de lenguaje natural ejecutado en local.<br>
 > `Python` · `IA embebida` · `Automatización`
 
 <img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg" width="100%">
