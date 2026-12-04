@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="divisor">
-  <linearGradient id="l" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="#334155" stop-opacity="0"/>
-    <stop offset="25%" stop-color="#334155" stop-opacity="1"/>
-    <stop offset="45%" stop-color="#22d3ee" stop-opacity="0.75"/>
-    <stop offset="50%" stop-color="#6366f1" stop-opacity="0.9"/>
-    <stop offset="55%" stop-color="#a855f7" stop-opacity="0.75"/>
-    <stop offset="75%" stop-color="#334155" stop-opacity="1"/>
-    <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
-  </linearGradient>
-  <line x1="0" y1="12" x2="1200" y2="12" stroke="url(#l)" stroke-width="1.5"/>
+  <defs>
+    <linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="1200" y2="12">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#334155" stop-opacity="1"/>
+      <stop offset="41%" stop-color="#22d3ee" stop-opacity="0.8"/>
+      <stop offset="48%" stop-color="#6366f1" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#a855f7" stop-opacity="0.8"/>
+      <stop offset="78%" stop-color="#334155" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11.25" width="1200" height="1.5" fill="url(#l)"/>
   <rect x="592" y="4" width="16" height="16" transform="rotate(45 600 12)" fill="#0d1117" stroke="#6366f1" stroke-width="1.4"/>
   <rect x="597" y="9" width="6" height="6" transform="rotate(45 600 12)" fill="#22d3ee"/>
 </svg>
