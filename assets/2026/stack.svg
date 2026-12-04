@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Stack tecnológico">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="100%" stop-color="#0a0f1f"/>
+    </linearGradient>
+    <linearGradient id="scanline" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="33%" stop-color="#6366f1" stop-opacity="0.9"/>
+      <stop offset="66%" stop-color="#a855f7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="210" rx="10" fill="url(#cardBg)" stroke="#1e293b"/>
+  <rect x="10" y="0" width="1180" height="2" fill="url(#topEdge)"/>
+
+  <g font-family="'JetBrains Mono',Consolas,monospace" font-size="10" letter-spacing="2.6">
+    <text x="44" y="34" fill="#22d3ee">LENGUAJES</text>
+    <text x="334" y="34" fill="#818cf8">FRAMEWORKS</text>
+    <text x="624" y="34" fill="#c084fc">DATOS</text>
+    <text x="894" y="34" fill="#38bdf8">INFRAESTRUCTURA</text>
+  </g>
+
+  <rect x="0" y="46" width="1200" height="1" fill="#16203a"/>
+
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#cbd5e1">
+    <text x="56" y="82">Java</text>
+    <text x="56" y="112">Python</text>
+    <text x="56" y="142">TypeScript</text>
+    <text x="56" y="172">JavaScript</text>
+
+    <text x="346" y="82">Spring Boot</text>
+    <text x="346" y="112">Angular</text>
+    <text x="346" y="142">React</text>
+    <text x="346" y="172">Node.js</text>
+
+    <text x="636" y="82">SQL Server</text>
+    <text x="636" y="112">MySQL</text>
+    <text x="636" y="142">MongoDB</text>
+    <text x="636" y="172">PostgreSQL</text>
+
+    <text x="906" y="82">Docker</text>
+    <text x="906" y="112">CI/CD</text>
+    <text x="906" y="142">Git / GitHub</text>
+    <text x="906" y="172">Linux</text>
+  </g>
+
+  <g>
+    <g fill="#22d3ee">
+      <circle cx="44" cy="78" r="2.6"/><circle cx="44" cy="108" r="2.6"/>
+      <circle cx="44" cy="138" r="2.6"/><circle cx="44" cy="168" r="2.6"/>
+    </g>
+    <g fill="#818cf8">
+      <circle cx="334" cy="78" r="2.6"/><circle cx="334" cy="108" r="2.6"/>
+      <circle cx="334" cy="138" r="2.6"/><circle cx="334" cy="168" r="2.6"/>
+    </g>
+    <g fill="#c084fc">
+      <circle cx="624" cy="78" r="2.6"/><circle cx="624" cy="108" r="2.6"/>
+      <circle cx="624" cy="138" r="2.6"/><circle cx="624" cy="168" r="2.6"/>
+    </g>
+    <g fill="#38bdf8">
+      <circle cx="894" cy="78" r="2.6"/><circle cx="894" cy="108" r="2.6"/>
+      <circle cx="894" cy="138" r="2.6"/><circle cx="894" cy="168" r="2.6"/>
+    </g>
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="4s" repeatCount="indefinite"/>
+  </g>
+
+  <rect x="0" y="0" width="1200" height="14" fill="url(#scanline)">
+    <animate attributeName="y" values="-14;210" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
