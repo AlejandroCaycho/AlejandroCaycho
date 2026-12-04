@@ -11,17 +11,23 @@ Perú · [carlos.caycho.casas@vallegrande.edu.pe](mailto:carlos.caycho.casas@val
 
 ## Proyectos
 
-**Sistema de gestión para restaurantes**
+### Sistema de gestión para restaurantes
+
 Pedidos, reservas, control de inventario y reportería automatizada.
-`Spring Boot` · `SQL Server` · `Angular` · `JasperReports`
 
-**Reclamos y facturación web**
+`Spring Boot` `SQL Server` `Angular` `JasperReports`
+
+### Reclamos y facturación web
+
 Facturación electrónica con notificaciones en tiempo real y chat de soporte.
-`Spring Boot` · `React` · `WebSockets`
 
-**Automatización por voz**
+`Spring Boot` `React` `WebSockets`
+
+### Automatización por voz
+
 Control del sistema mediante comandos de voz, con procesamiento en local.
-`Python` · `Procesamiento de lenguaje natural`
+
+`Python` `Procesamiento de lenguaje natural`
 
 ---
 
