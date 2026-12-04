@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/banner.svg">
-  <img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/banner.svg" alt="Carlos Alejandro Caycho — Full Stack Engineer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/banner.svg?v=3">
+  <img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/banner.svg?v=3" alt="Carlos Alejandro Caycho — Full Stack Engineer" width="100%">
 </picture>
 
 <br>
@@ -18,7 +18,7 @@ experiencias de usuario precisas. Diseño software que escala, se mantiene y se 
 
 </div>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
 
 <table>
 <tr>
@@ -47,7 +47,7 @@ que resuelve problemas reales con calidad medible.
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
 
 <div align="center">
 
@@ -67,7 +67,7 @@ que resuelve problemas reales con calidad medible.
 
 </div>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
 
 ## ◈ Áreas de Especialidad
 
@@ -106,7 +106,7 @@ automatización de procesos.
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
 
 ## ◈ Proyectos
 
@@ -122,7 +122,7 @@ automatización de procesos.
 > Sistema de control por voz con procesamiento de lenguaje natural ejecutado en local.<br>
 > `Python` · `IA embebida` · `Automatización`
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
 
 ## ◈ Principios de Ingeniería
 
@@ -157,7 +157,7 @@ ambientes idénticos de desarrollo a producción.
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
 
 <div align="center">
 
@@ -171,4 +171,4 @@ ambientes idénticos de desarrollo a producción.
 
 </div>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
