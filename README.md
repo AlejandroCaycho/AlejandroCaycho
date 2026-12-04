@@ -122,22 +122,40 @@ automatización de procesos.
 > Sistema de control por voz con procesamiento de lenguaje natural ejecutado en local.
 > `Python` · `IA embebida` · `Automatización`
 
-<br>
-
-<div align="center">
-
 <img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg" width="100%">
 
-### ◈ Actividad
+## ◈ Principios de Ingeniería
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlejandroCaycho&bg_color=050810&color=67e8f9&line=6366f1&point=a855f7&area=true&area_color=1e1b4b&hide_border=true&custom_title=Contribution%20Timeline" width="100%" alt="Actividad"/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br>
+**01 — Claridad sobre ingenio**
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejandroCaycho&layout=compact&bg_color=050810&title_color=67e8f9&text_color=94a3b8&icon_color=818cf8&border_color=1e293b&hide_border=true&langs_count=8" height="165" alt="Lenguajes"/>
-<img src="https://github-readme-stats.vercel.app/api?username=AlejandroCaycho&show_icons=true&bg_color=050810&title_color=67e8f9&text_color=94a3b8&icon_color=818cf8&border_color=1e293b&hide_border=true&include_all_commits=true&rank_icon=github" height="165" alt="Estadísticas"/>
+Código que se lee en seis meses vale más que el atajo que nadie entiende.
+Convenciones explícitas, nombres honestos, cero magia oculta.
 
-</div>
+**02 — Límites bien definidos**
+
+Cada capa con una responsabilidad. Controladores delgados, dominio aislado,
+persistencia desacoplada. El cambio debe ser local, no una cirugía.
+
+</td>
+<td width="50%" valign="top">
+
+**03 — Datos primero**
+
+El modelo define el sistema. Integridad referencial, índices justificados y
+consultas medidas antes de optimizar.
+
+**04 — Despliegue reproducible**
+
+Si no está automatizado, no existe. Contenedores, versionado semántico y
+ambientes idénticos de desarrollo a producción.
+
+</td>
+</tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg" width="100%">
 
