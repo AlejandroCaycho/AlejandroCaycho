@@ -23,4 +23,4 @@ Perú · [carlos.caycho.casas@vallegrande.edu.pe](mailto:carlos.caycho.casas@val
 ## Contacto
 
 - Email — [carlos.caycho.casas@vallegrande.edu.pe](mailto:carlos.caycho.casas@vallegrande.edu.pe)
-- WhatsApp — [+51 903 011 604](https://wa.me/51903011604)
+- WhatsApp — [+51 902 165 829](https://wa.me/51902165829)
