@@ -1,174 +1,123 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/banner.svg?v=3">
-  <img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/banner.svg?v=3" alt="Carlos Alejandro Caycho — Full Stack Engineer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/banner.svg?v=5">
+  <img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/banner.svg?v=5" alt="Carlos Alejandro Caycho — Full Stack Engineering" width="100%">
 </picture>
 
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/ticker.svg?v=5" width="100%" alt="Stack"/>
+
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/role.svg?v=5" width="100%" alt="Rol"/>
+
 <br>
-
-<div align="center">
-
-**`ANÁLISIS DE SISTEMAS`** &nbsp;·&nbsp; **`FULL STACK ENGINEERING`** &nbsp;·&nbsp; **`ARQUITECTURA DE SOFTWARE`**
-
-Arquitecto de soluciones enfocado en sistemas empresariales, APIs robustas y
-experiencias de usuario precisas. Diseño software que escala, se mantiene y se entiende.
-
-<a href="mailto:carlos.caycho.casas@vallegrande.edu.pe"><img src="https://img.shields.io/badge/Email-0a0f1c?style=for-the-badge&logo=gmail&logoColor=22d3ee"/></a>
-<a href="https://wa.me/51903011604"><img src="https://img.shields.io/badge/WhatsApp-0a0f1c?style=for-the-badge&logo=whatsapp&logoColor=22d3ee"/></a>
-<a href="https://github.com/AlejandroCaycho"><img src="https://img.shields.io/badge/GitHub-0a0f1c?style=for-the-badge&logo=github&logoColor=22d3ee"/></a>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="middle">
 
-### ⟡ Perfil
-
-Estudiante avanzado de **Análisis de Sistemas** con experiencia construyendo
-sistemas de producción de punta a punta: modelado de datos, servicios backend,
-interfaces y despliegue.
-
-Mi enfoque es la **ingeniería aplicada**: menos teoría decorativa, más software
-que resuelve problemas reales con calidad medible.
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/terminal.svg?v=5" width="100%" alt="Terminal"/>
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="middle" align="center">
 
-### ⟡ Enfoque actual
+<a href="mailto:carlos.caycho.casas@vallegrande.edu.pe"><img src="https://img.shields.io/badge/EMAIL-050810?style=for-the-badge&logo=minutemailer&logoColor=22d3ee"/></a>
+<a href="https://wa.me/51903011604"><img src="https://img.shields.io/badge/WHATSAPP-050810?style=for-the-badge&logo=whatsapp&logoColor=22d3ee"/></a>
+<br>
+<a href="https://github.com/AlejandroCaycho"><img src="https://img.shields.io/badge/GITHUB-050810?style=for-the-badge&logo=github&logoColor=22d3ee"/></a>
 
-- **Backend** — Spring Boot, APIs REST, seguridad y persistencia
-- **Frontend** — Angular y React con arquitectura por componentes
-- **Datos** — SQL Server, MySQL, MongoDB
-- **Infraestructura** — Docker, CI/CD, despliegue contenedorizado
+<br><br>
+
+<sub>Ingeniería limpia.<br>Sistemas que perduran.</sub>
 
 </td>
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=5" width="100%">
 
-<div align="center">
+<h2 align="center">◈ Stack Tecnológico</h2>
 
-## ◈ Stack Tecnológico
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/stack.svg?v=5" width="100%" alt="Stack"/>
 
-`LENGUAJES` &nbsp;&nbsp; `FRAMEWORKS` &nbsp;&nbsp; `DATOS` &nbsp;&nbsp; `INFRAESTRUCTURA`
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=5" width="100%">
 
-<br>
+<h2 align="center">◈ Áreas de Especialidad</h2>
 
-<img src="https://skillicons.dev/icons?i=java,python,ts,js&theme=dark&perline=4" height="52" alt="Java, Python, TypeScript, JavaScript"/>
-<br>
-<img src="https://skillicons.dev/icons?i=spring,angular,react,nodejs&theme=dark&perline=4" height="52" alt="Spring, Angular, React, Node.js"/>
-<br>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,docker&theme=dark&perline=4" height="52" alt="MongoDB, MySQL, PostgreSQL, Docker"/>
-<br>
-<img src="https://skillicons.dev/icons?i=git,github,figma,linux&theme=dark&perline=4" height="52" alt="Git, GitHub, Figma, Linux"/>
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/cards.svg?v=5" width="100%" alt="Áreas"/>
 
-</div>
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=5" width="100%">
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
-
-## ◈ Áreas de Especialidad
+<h2 align="center">◈ Proyectos</h2>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-**Sistemas Empresariales**
+**Sistema Integral de Restaurantes**
 
-Arquitecturas modulares para operaciones críticas: facturación, inventarios,
-reservas y reportería.
+Autenticación, pedidos, reservas, inventario y reportería automatizada.
 
-`Spring Boot` `SQL Server` `JasperReports`
-
-</td>
-<td width="33%" valign="top">
-
-**Plataformas Web**
-
-Aplicaciones con autenticación, tiempo real y paneles administrativos
-de alto rendimiento.
-
-`Angular` `React` `Node.js` `WebSockets`
+`Spring Boot` `Angular` `SQL Server`
 
 </td>
 <td width="33%" valign="top">
 
-**Ingeniería de Datos**
+**Reclamos y Facturación Web**
 
-Modelado relacional y no relacional, optimización de consultas y
-automatización de procesos.
+Facturación electrónica con notificaciones en tiempo real y chat de soporte.
 
-`MySQL` `MongoDB` `Docker` `CI/CD`
+`Spring Boot` `React` `Socket`
+
+</td>
+<td width="33%" valign="top">
+
+**Automatización por Voz Local**
+
+Control de sistema mediante comandos de voz con procesamiento en local.
+
+`Python` `NLU` `Automatización`
 
 </td>
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=5" width="100%">
 
-## ◈ Proyectos
-
-> **Sistema Integral de Gestión para Restaurantes**<br>
-> Plataforma completa: autenticación, pedidos, reservas, control de inventario y reportería automatizada.<br>
-> `Spring Boot` · `Angular` · `SQL Server` · `JasperReports`
-
-> **Plataforma de Reclamos y Facturación Web**<br>
-> Módulo de facturación electrónica con notificaciones en tiempo real y chat de soporte integrado.<br>
-> `Spring Boot` · `React` · `Socket` · `Docker`
-
-> **Asistente de Automatización Local**<br>
-> Sistema de control por voz con procesamiento de lenguaje natural ejecutado en local.<br>
-> `Python` · `IA embebida` · `Automatización`
-
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
-
-## ◈ Principios de Ingeniería
+<h2 align="center">◈ Principios</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 — Claridad sobre ingenio**
+**`01` Claridad sobre ingenio**
 
 Código que se lee en seis meses vale más que el atajo que nadie entiende.
-Convenciones explícitas, nombres honestos, cero magia oculta.
 
-**02 — Límites bien definidos**
+**`02` Límites bien definidos**
 
-Cada capa con una responsabilidad. Controladores delgados, dominio aislado,
-persistencia desacoplada. El cambio debe ser local, no una cirugía.
+Cada capa con una responsabilidad. El cambio debe ser local, no una cirugía.
 
 </td>
 <td width="50%" valign="top">
 
-**03 — Datos primero**
+**`03` Datos primero**
 
-El modelo define el sistema. Integridad referencial, índices justificados y
-consultas medidas antes de optimizar.
+El modelo define el sistema. Integridad referencial e índices justificados.
 
-**04 — Despliegue reproducible**
+**`04` Despliegue reproducible**
 
-Si no está automatizado, no existe. Contenedores, versionado semántico y
-ambientes idénticos de desarrollo a producción.
+Si no está automatizado, no existe. Contenedores y ambientes idénticos.
 
 </td>
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
+<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=5" width="100%">
 
 <div align="center">
-
-### ◈ Contacto
 
 <a href="mailto:carlos.caycho.casas@vallegrande.edu.pe"><img src="https://img.shields.io/badge/carlos.caycho.casas@vallegrande.edu.pe-050810?style=for-the-badge&logo=minutemailer&logoColor=22d3ee"/></a>
 
 <br><br>
 
-<sub>Ingeniería limpia. Sistemas que perduran. — Actualizado diciembre 2026</sub>
+<sub>Actualizado diciembre 2026</sub>
 
 </div>
-
-<img src="https://raw.githubusercontent.com/AlejandroCaycho/AlejandroCaycho/main/assets/divider.svg?v=3" width="100%">
