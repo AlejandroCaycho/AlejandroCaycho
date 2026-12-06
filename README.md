@@ -51,8 +51,8 @@ Estudiante avanzado de **Análisis de Sistemas** en Perú. Diseño y construyo s
 ### Actividad
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AlejandroCaycho&show_icons=true&hide_border=true&hide_rank=true&theme=transparent&title_color=3178C6&icon_color=3178C6&text_color=8b949e&locale=es" alt="stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejandroCaycho&layout=compact&hide_border=true&theme=transparent&title_color=3178C6&text_color=8b949e&locale=es" alt="langs" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=AlejandroCaycho&show_icons=true&hide_border=true&hide_rank=true&theme=transparent&title_color=3178C6&icon_color=3178C6&text_color=8b949e" alt="stats" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AlejandroCaycho&layout=compact&hide_border=true&theme=transparent&title_color=3178C6&text_color=8b949e" alt="langs" />
 </p>
 
 ---
